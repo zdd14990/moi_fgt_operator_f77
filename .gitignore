@@ -1,0 +1,13 @@
+# Compiled objects, static archives, and executables
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.exe
+*.mod
+test_moi_boxfgt2d
+fort.*
+*.data
